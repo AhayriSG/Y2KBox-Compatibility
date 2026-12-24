@@ -8,6 +8,14 @@ body:
       value: |
         Report the behavior you actually tested. You can leave non-essential details blank if you do not know them. Please search existing issues before opening a duplicate report.
 
+  - type: checkboxes
+    id: read-guide
+    attributes:
+      label: Before submitting
+      options:
+        - label: I have read the [Y2KBox Diagnostics Guide](https://github.com/AhayriSG/Y2KBox/blob/main/docs/DIAGNOSTICS.md#investigating-graphics-and-performance-issues) and understand how to describe what I tested and provide useful supporting evidence.
+          required: true
+
   - type: input
     id: software
     attributes:
