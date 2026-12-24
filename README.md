@@ -51,7 +51,6 @@ In addition to a compatibility status, reports can use labels to identify their 
 - [**d3d9**](https://github.com/AhayriSG/Y2KBox-Compatibility/issues?q=state%3Aopen%20label%3Ad3d9) — the game uses Direct3D 9.
 - [**openGL**](https://github.com/AhayriSG/Y2KBox-Compatibility/issues?q=state%3Aopen%20label%3AopenGL) — the game uses OpenGL for rendering.
 - [**driver-limitation**](https://github.com/AhayriSG/Y2KBox-Compatibility/issues?q=state%3Aopen%20label%3Adriver-limitation) — the issue is caused by a guest-side driver limitation, and a Y2KBox-side fix would risk breaking other software.
-- **wontfix** — this will not be worked on.
 - **invalid** — the report does not appear to be valid.
 
 ## Submit a compatibility report
