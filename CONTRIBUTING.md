@@ -19,21 +19,24 @@ Please provide as much of the following as you can:
 
 - Software name, version, and whether it is a game or application.
 - Y2KBox version or build.
-- Guest operating system and relevant virtual hardware or configuration details.
+- Host operating system and execution backend (TCG or KVM).
+- Guest operating system.
+- Display resolution and relevant settings.
 - Installation and launch results.
 - What features or scenarios you tested and how the software behaved.
-- Display resolution, graphics settings, and other relevant settings.
 - Problems encountered, steps to reproduce them, and any workarounds.
 - Screenshots, videos, logs, or other diagnostic evidence, if available.
 
-You can submit a report even if some details are unknown. Be clear about what you could and could not test.
+You do not need to document virtual hardware. You can submit a report even if some details are unknown; be clear about what you could and could not test.
 
 ## Choosing a compatibility status
 
-- **Working:** The software behaves as expected for its original era on an era-appropriate Windows XP PC. Modern resolutions, refresh rates, graphics features, and performance levels are not requirements.
-- **Playable with issues:** The software is usable, but has noticeable problems.
-- **Runs with limitations:** It starts and runs, but important functionality is unavailable.
-- **Broken:** It cannot be installed, launched, or used reliably.
+Choose one status based on the behavior you actually tested, judged against expectations for the software's original era:
+
+- **Working:** Functions as expected, with performance and behavior in line with its era.
+- **Good enough:** Usable, but has noticeable glitches, performance problems, or other issues.
+- **Unacceptable:** Severe glitches, performance problems, or missing functionality make the experience impractical.
+- **Broken:** Fails to launch, crashes, hangs, or otherwise cannot reach a usable state.
 
 Do not use an **Untested** status. If you have not tested the software, there is no compatibility result to submit yet.
 
