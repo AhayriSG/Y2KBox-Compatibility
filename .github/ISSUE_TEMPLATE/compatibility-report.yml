@@ -13,7 +13,7 @@ body:
     attributes:
       label: Before submitting
       options:
-        - label: I have read the [Y2KBox Diagnostics Guide](https://github.com/AhayriSG/Y2KBox/blob/81c0586ae03f7b7438f2e1f27560fc75ce1496cb/docs/DIAGNOSTICS.md#investigating-graphics-and-performance-issues) and understand how to describe what I tested and provide useful supporting evidence.
+        - label: I have read the [Y2KBox Diagnostics Guide](https://github.com/AhayriSG/Y2KBox/blob/main/docs/DIAGNOSTICS.md#investigating-graphics-and-performance-issues) and understand how to describe what I tested and provide useful supporting evidence.
           required: true
 
   - type: input
