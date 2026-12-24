@@ -52,7 +52,7 @@ In addition to a compatibility status, reports can use labels to identify their 
 
 [Open a new compatibility report](https://github.com/AhayriSG/Y2KBox-Compatibility/issues/new?template=compatibility-report.yml).
 
-Please include the software name and version, Y2KBox version or build, host operating system, execution backend (TCG or KVM), guest operating system, what you tested, and the result. Non-essential details can be left blank when unknown. Screenshots, logs, and clear reproduction steps are helpful. See [CONTRIBUTING.md](CONTRIBUTING.md) for guidance.
+See [CONTRIBUTING.md](CONTRIBUTING.md) for reporting guidance.
 
 ## Browse reports
 
