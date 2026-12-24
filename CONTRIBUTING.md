@@ -20,9 +20,10 @@ Fill in the report form with the information available to you:
 - **Software version:** edition, patch, build, or release information, if known.
 - **Software type and compatibility status:** choose the appropriate options.
 - **Y2KBox version or build:** identify the build you tested.
-- **Host OS and Guest OS:** select the operating systems used for the test.
+- **Host OS and Guest OS:** select the operating systems used for the test. Also apply the matching execution-backend label: **Windows (TCG)** for a Windows host using QEMU TCG, or **Linux (KVM)** for a Linux host using QEMU KVM.
 - **Test environment:** include the display resolution, refresh rate, and relevant graphics settings.
 - **Test results:** describe what you tested, what worked, and any problems or limitations.
+- **Execution backend label:** use **Windows (TCG)** for Windows-host tests running under TCG, or **Linux (KVM)** for Linux-host tests running under KVM. These labels identify the host/backend combination; they do not describe the Windows XP guest.
 - **Evidence and additional information:** attach screenshots, videos, logs, or diagnostic output, and link useful reference information where available.
 
 You can submit a report even if some optional details are unknown. Be clear about what you could and could not test. Virtual hardware details are not needed.
