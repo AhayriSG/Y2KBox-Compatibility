@@ -59,7 +59,9 @@ In addition to a compatibility status, reports can use labels to identify their 
 
 [Open a new compatibility report](https://github.com/AhayriSG/Y2KBox-Compatibility/issues/new?template=compatibility-report.yml).
 
-If the same game or application already has a report for a **different host operating system**, you can still submit a separate report for the host OS you tested. For example, a Windows-host report and a Linux-host report are both welcome, even when they cover the same software version. Use the same software title, select your actual host OS, and link the related report so readers can compare the results. For the same host OS and software version, update or comment on the existing report instead of creating a duplicate unless your test covers a materially different version or configuration.
+If the same game or application already has a report for a **different host operating system**, you can submit a separate report for the host OS you tested. For example, Windows-host and Linux-host reports are both welcome for the same game. Use the same software title, select your actual host OS, and link the related report so readers can compare the results.
+
+**Do not create a second issue for the same game or application on the same host operating system.** Add new test results, newer Y2KBox build results, or additional software-version findings as a comment on the existing issue instead.
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for reporting guidance.
 
