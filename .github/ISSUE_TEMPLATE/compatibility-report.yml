@@ -17,14 +17,6 @@ body:
           required: true
 
   - type: input
-    id: software
-    attributes:
-      label: Software name
-      placeholder: e.g. Age of Empires II
-    validations:
-      required: true
-
-  - type: input
     id: version
     attributes:
       label: Software version
