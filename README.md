@@ -45,6 +45,10 @@ In addition to a compatibility status, reports can use labels to identify their 
 - [**Game**](https://github.com/AhayriSG/Y2KBox-Compatibility/issues?q=state%3Aopen%20label%3AGame) — a game or game-related software.
 - [**Application**](https://github.com/AhayriSG/Y2KBox-Compatibility/issues?q=state%3Aopen%20label%3AApplication) — a general-purpose application.
 - [**dxvk**](https://github.com/AhayriSG/Y2KBox-Compatibility/issues?q=state%3Aopen%20label%3Adxvk) — issues involving DXVK, including compatibility, rendering, and configuration.
+- [**d3d7**](https://github.com/AhayriSG/Y2KBox-Compatibility/issues?q=state%3Aopen%20label%3Ad3d7) — the game uses Direct3D 7.
+- [**d3d8**](https://github.com/AhayriSG/Y2KBox-Compatibility/issues?q=state%3Aopen%20label%3Ad3d8) — the game uses Direct3D 8.
+- [**d3d9**](https://github.com/AhayriSG/Y2KBox-Compatibility/issues?q=state%3Aopen%20label%3Ad3d9) — the game uses Direct3D 9.
+- [**openGL**](https://github.com/AhayriSG/Y2KBox-Compatibility/issues?q=state%3Aopen%20label%3AopenGL) — the game uses OpenGL for rendering.
 - **wontfix** — this will not be worked on.
 - **invalid** — the report does not appear to be valid.
 
