@@ -20,7 +20,6 @@ body:
     id: software
     attributes:
       label: Software name
-      description: Include the full title or application name.
       placeholder: e.g. Age of Empires II
     validations:
       required: true
