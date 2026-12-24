@@ -104,20 +104,11 @@ body:
       required: false
 
   - type: textarea
-    id: tested
+    id: test-results
     attributes:
-      label: What did you test?
-      description: Describe installation, startup, and the features or scenarios you actually tried.
-      placeholder: Steps taken and observed results...
-    validations:
-      required: true
-
-  - type: textarea
-    id: issues
-    attributes:
-      label: Issues and limitations
-      description: Describe glitches, crashes, freezes, performance problems, missing features, or workarounds. Write "None observed" if applicable.
-      placeholder: Include reproduction steps and whether the issue is repeatable.
+      label: What did you test, and what were the results?
+      description: Describe what you tested, whether it worked as expected, and any issues or limitations you encountered. Include relevant details such as crashes, rendering glitches, performance problems, or missing functionality. If you encountered no issues, say so.
+      placeholder: Describe what you tried and what happened...
     validations:
       required: true
 
