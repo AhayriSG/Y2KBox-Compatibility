@@ -44,6 +44,8 @@ In addition to a compatibility status, reports can use labels to identify their 
 
 - [**Game**](https://github.com/AhayriSG/Y2KBox-Compatibility/issues?q=state%3Aopen%20label%3AGame) — a game or game-related software.
 - [**Application**](https://github.com/AhayriSG/Y2KBox-Compatibility/issues?q=state%3Aopen%20label%3AApplication) — a general-purpose application.
+- [**Windows (TCG)**](https://github.com/AhayriSG/Y2KBox-Compatibility/issues?q=state%3Aopen%20label%3A%22Windows%20%28TCG%29%22) — tested on a Windows host using QEMU's TCG emulation backend.
+- [**Linux (KVM)**](https://github.com/AhayriSG/Y2KBox-Compatibility/issues?q=state%3Aopen%20label%3A%22Linux%20%28KVM%29%22) — tested on a Linux host using QEMU's KVM acceleration backend.
 - [**dxvk**](https://github.com/AhayriSG/Y2KBox-Compatibility/issues?q=state%3Aopen%20label%3Adxvk) — issues involving DXVK, including compatibility, rendering, and configuration.
 - [**ddraw**](https://github.com/AhayriSG/Y2KBox-Compatibility/issues?q=state%3Aopen%20label%3Addraw) — the game uses DirectDraw.
 - [**d3d7**](https://github.com/AhayriSG/Y2KBox-Compatibility/issues?q=state%3Aopen%20label%3Ad3d7) — the game uses Direct3D 7.
