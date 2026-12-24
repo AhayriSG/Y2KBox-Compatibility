@@ -29,6 +29,8 @@ Please provide as much of the following as you can:
 
 You do not need to document virtual hardware. You can submit a report even if some details are unknown; be clear about what you could and could not test.
 
+For help collecting useful screenshots, logs, and diagnostic evidence, see the [Y2KBox Diagnostics Guide](https://github.com/AhayriSG/Y2KBox/blob/main/docs/DIAGNOSTICS.md).
+
 ## Choosing a compatibility status
 
 Choose one status based on the behavior you actually tested, judged against expectations for the software's original era:
