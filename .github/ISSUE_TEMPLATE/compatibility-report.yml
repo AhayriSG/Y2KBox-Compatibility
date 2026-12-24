@@ -91,7 +91,7 @@ body:
     id: vmware-workstation
     attributes:
       label: VMware Workstation compatibility
-      description: If known, describe whether the game works in VMware Workstation, including any graphics-related issues. See the [Virtual GPU Adapter Compatibility List](https://emulation.gametechwiki.com/index.php/Virtual_GPU_Adapter_Compatibility_List) for reference. This information is separate from your Y2KBox test results.
+      description: If you have tested it separately, describe whether the game works in a VMware Workstation virtual machine on your host system, including any graphics-related issues. This is an independent reference test, not a Y2KBox test. See the [Virtual GPU Adapter Compatibility List](https://emulation.gametechwiki.com/index.php/Virtual_GPU_Adapter_Compatibility_List) for reference.
     validations:
       required: false
 
@@ -99,7 +99,7 @@ body:
     id: dxvk-compatibility
     attributes:
       label: DXVK compatibility
-      description: If known or tested, describe whether the game works with DXVK, including any differences, rendering issues, or other problems. See the [DXVK documentation](https://github.com/doitsujin/dxvk/wiki) for reference. This information is separate from your Y2KBox test results.
+      description: If you have tested it separately, describe whether the game works when run with DXVK on your host system, including any differences, rendering issues, or other problems. This is an independent reference test; it does not refer to DXVK being used by Y2KBox. See the [DXVK documentation](https://github.com/doitsujin/dxvk/wiki) for reference.
     validations:
       required: false
 
