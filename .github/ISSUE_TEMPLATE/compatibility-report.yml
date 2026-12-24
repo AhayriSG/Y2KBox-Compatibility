@@ -99,7 +99,7 @@ body:
     id: dxvk-compatibility
     attributes:
       label: DXVK compatibility
-      description: If you have tested it separately, describe whether the game works when run with DXVK on your host system, including any differences, rendering issues, or other problems. This is an independent reference test; it does not refer to DXVK being used by Y2KBox. See the [DXVK documentation](https://github.com/doitsujin/dxvk/wiki) for reference.
+      description: If you have tested it separately, describe whether the game works when run with DXVK on your host system, including any differences, rendering issues, or other problems. This is an independent reference test; it does not refer to DXVK being used by Y2KBox. You can also check the [DXVK issue tracker](https://github.com/doitsujin/dxvk/issues/) to see whether problems with the game or application have already been reported.
     validations:
       required: false
 
