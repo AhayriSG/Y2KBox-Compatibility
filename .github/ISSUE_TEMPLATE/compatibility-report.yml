@@ -71,6 +71,14 @@ body:
       required: false
 
   - type: textarea
+    id: vmware-workstation
+    attributes:
+      label: VMware Workstation compatibility
+      description: If known, describe whether the game works in VMware Workstation, including any graphics-related issues. See the [Virtual GPU Adapter Compatibility List](https://emulation.gametechwiki.com/index.php/Virtual_GPU_Adapter_Compatibility_List) for reference. This information is separate from your Y2KBox test results.
+    validations:
+      required: false
+
+  - type: textarea
     id: tested
     attributes:
       label: What did you test?
