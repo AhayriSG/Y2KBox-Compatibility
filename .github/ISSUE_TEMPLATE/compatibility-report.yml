@@ -116,7 +116,7 @@ body:
     id: evidence
     attributes:
       label: Evidence and additional information
-      description: Attach screenshots, videos, logs, or diagnostic output. You can also link relevant sources such as the game’s PCGamingWiki page and include useful details from it (for example, graphics APIs, known issues, patches, or compatibility notes). Clearly distinguish published information from what you tested yourself. If you have no additional evidence or links, write "None".
+      description: Attach screenshots, videos, logs, or diagnostic output. You can also link relevant sources such as the game’s [PCGamingWiki](https://www.pcgamingwiki.com/wiki/Home) page and include useful details from it (for example, graphics APIs, known issues, patches, or compatibility notes). Clearly distinguish published information from what you tested yourself. If you have no additional evidence or links, write "None".
       placeholder: Drag and drop attachments here, or paste links.
     validations:
       required: true
