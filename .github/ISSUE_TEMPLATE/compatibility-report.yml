@@ -79,6 +79,14 @@ body:
       required: false
 
   - type: textarea
+    id: dxvk-compatibility
+    attributes:
+      label: DXVK compatibility
+      description: If known or tested, describe whether the game works with DXVK, including any differences, rendering issues, or other problems. See the [DXVK documentation](https://github.com/doitsujin/dxvk/wiki) for reference. This information is separate from your Y2KBox test results.
+    validations:
+      required: false
+
+  - type: textarea
     id: tested
     attributes:
       label: What did you test?
