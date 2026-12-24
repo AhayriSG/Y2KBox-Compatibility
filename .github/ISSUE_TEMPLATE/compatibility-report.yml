@@ -1,6 +1,6 @@
 name: Compatibility report
 description: Report how a game or application behaves in Y2KBox.
-title: "[Compatibility]: "
+title: "[Game/Application Name]"
 labels: []
 body:
   - type: markdown
