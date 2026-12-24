@@ -68,7 +68,7 @@ body:
         Resolution:
         Graphics/settings:
     validations:
-      required: false
+      required: true
 
   - type: textarea
     id: vmware-workstation
