@@ -41,10 +41,6 @@ body:
       options:
         - Game
         - Application
-        - Utility or system tool
-        - Development tool
-        - Installer
-        - Other
     validations:
       required: true
 
@@ -55,8 +51,8 @@ body:
       description: Rate the tested experience against expectations for the software's original era, not modern hardware standards.
       options:
         - Working
-        - Playable with issues
-        - Runs with limitations
+        - Good enough
+        - Unacceptable
         - Broken
     validations:
       required: true
@@ -73,12 +69,13 @@ body:
     id: environment
     attributes:
       label: Test environment
-      description: Include guest OS, relevant Y2KBox configuration, virtual hardware, resolution, and settings where known.
+      description: Include the host OS, execution backend, guest OS, resolution, and relevant settings where known. Virtual hardware details are not needed.
       placeholder: |
+        Host OS:
+        Execution backend (TCG or KVM):
         Guest OS:
         Resolution:
         Graphics/settings:
-        Other relevant configuration:
     validations:
       required: false
 
