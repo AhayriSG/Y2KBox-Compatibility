@@ -35,7 +35,7 @@ For help collecting useful screenshots, logs, and diagnostic evidence, see the [
 
 Choose one status based on the behavior you actually tested, judged against expectations for the software's original era:
 
-- **Working:** Functions as expected, with performance and behavior in line with its era.
+- **Working:** Functions as expected out of the box, with performance and behavior in line with its era.
 - **Good enough:** Usable, but has noticeable glitches, performance problems, or other issues.
 - **Unacceptable:** Severe glitches, performance problems, or missing functionality make the experience impractical.
 - **Broken:** Fails to launch, crashes, hangs, or otherwise cannot reach a usable state.
