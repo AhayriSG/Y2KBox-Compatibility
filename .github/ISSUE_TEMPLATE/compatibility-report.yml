@@ -85,7 +85,7 @@ body:
         Resolution and refresh rate:
         Graphics/settings:
     validations:
-      required: true
+      required: false
 
   - type: textarea
     id: vmware-workstation
