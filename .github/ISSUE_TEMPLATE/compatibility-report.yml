@@ -80,7 +80,7 @@ body:
     id: environment
     attributes:
       label: Test environment
-      description: Include the display resolution, refresh rate, and relevant graphics settings. Virtual hardware details are not needed.
+      description: Include the display resolution, refresh rate, and relevant graphics settings.
       placeholder: |
         Resolution and refresh rate:
         Graphics/settings:
