@@ -9,6 +9,8 @@ Thanks for helping document software compatibility with Y2KBox.
 ## Before submitting
 
 - Search existing issues to see whether the same software version has already been reported.
+- If the same software already has a report for a **different host operating system**, you may create a separate report for the host OS you tested. For example, the same game and version can have one report for a Windows host and another for a Linux host. Keep the same software title, select your actual host OS and matching backend label, and link the related report in your new report so the results can be compared.
+- If the same software version is already reported for the **same host operating system**, update or comment on that report rather than creating another one, unless your test covers a materially different version or configuration.
 - Use the software's full title in the issue title. Include its version, edition, patch, or build in the **Software version** field when known.
 - Keep each report focused on one software title and tested version. Submit separate reports when versions behave differently or a materially different configuration changes the result.
 - Report what you actually tested. Do not mark software as **Working** based only on successful installation or launch if you did not test its normal functionality.
