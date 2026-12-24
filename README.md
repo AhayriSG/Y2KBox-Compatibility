@@ -6,24 +6,24 @@ Use this repository to share what works, what does not, and what limitations you
 
 ## Compatibility ratings
 
-Ratings describe the tested software version and configuration, not every release of that software.
+Ratings describe the tested software version and configuration, not every release of that software. Choose one status based on the experience you actually tested.
 
 | Status | Meaning |
 | --- | --- |
-| **Working** | Works as expected on an era-appropriate Windows XP PC, including reasonable period-appropriate performance and behavior. |
-| **Playable with issues** | Usable, but has noticeable glitches, performance problems, or other issues. |
-| **Runs with limitations** | Starts and runs, but important features or functionality are unavailable. |
-| **Broken** | Fails to install, launch, or operate reliably. |
+| [**Working**](https://github.com/AhayriSG/Y2KBox-Compatibility/issues?q=state%3Aopen%20label%3AWorking) | Functions as expected, with performance and behavior in line with its era. |
+| [**Good enough**](https://github.com/AhayriSG/Y2KBox-Compatibility/issues?q=state%3Aopen%20label%3A%22Good%20enough%22) | Usable, but has noticeable glitches, performance problems, or other issues. |
+| [**Unacceptable**](https://github.com/AhayriSG/Y2KBox-Compatibility/issues?q=state%3Aopen%20label%3AUnacceptable) | Severe glitches, performance problems, or missing functionality make the experience impractical. |
+| [**Broken**](https://github.com/AhayriSG/Y2KBox-Compatibility/issues?q=state%3Aopen%20label%3ABroken) | Fails to launch, crashes, hangs, or otherwise cannot reach a usable state. |
 
 There is no **Untested** status. Software without a submitted, verified report simply has no compatibility report yet.
 
 ## What does "Working" mean?
 
-Compatibility is judged against the expectations of the software's original era and the hardware capabilities targeted by Y2KBox—not modern gaming standards.
+Compatibility is judged against the expectations of the software's original era—not modern gaming standards.
 
 For example, a game that runs well at 800×600 or 1024×768 with period-appropriate performance can be **Working**. It does not need to support 1080p, 144 Hz, ultrawide displays, modern graphics features, or other enhancements that were not expected at the time.
 
-A report should describe the actual tested experience. Include the resolution, settings, and relevant configuration where possible.
+A report should describe the actual tested experience. Include the resolution, settings, host operating system, and execution backend where possible.
 
 ## What can be reported?
 
@@ -38,11 +38,21 @@ Both games and general-purpose software are welcome, including:
 
 Reports can cover installation, startup, normal use, graphics, audio, input, networking, performance, crashes, freezes, and workarounds.
 
+## Labels
+
+In addition to a compatibility status, reports can use labels to identify their type or technical area:
+
+- [**Game**](https://github.com/AhayriSG/Y2KBox-Compatibility/issues?q=state%3Aopen%20label%3AGame) — a game or game-related software.
+- [**Application**](https://github.com/AhayriSG/Y2KBox-Compatibility/issues?q=state%3Aopen%20label%3AApplication) — a general-purpose application.
+- [**dxvk**](https://github.com/AhayriSG/Y2KBox-Compatibility/issues?q=state%3Aopen%20label%3Adxvk) — issues involving DXVK, including compatibility, rendering, and configuration.
+- **wontfix** — this will not be worked on.
+- **invalid** — the report does not appear to be valid.
+
 ## Submit a compatibility report
 
 [Open a new compatibility report](https://github.com/AhayriSG/Y2KBox-Compatibility/issues/new?template=compatibility-report.yml).
 
-Please include the software name and version, Y2KBox version, relevant settings, what you tested, and the result. Screenshots, logs, and clear reproduction steps are helpful. See [CONTRIBUTING.md](CONTRIBUTING.md) for guidance.
+Please include the software name and version, Y2KBox version or build, host operating system, execution backend (TCG or KVM), guest operating system, what you tested, and the result. Non-essential details can be left blank when unknown. Screenshots, logs, and clear reproduction steps are helpful. See [CONTRIBUTING.md](CONTRIBUTING.md) for guidance.
 
 ## Browse reports
 
