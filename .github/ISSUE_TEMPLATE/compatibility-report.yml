@@ -95,13 +95,13 @@ body:
       description: Describe glitches, crashes, freezes, performance problems, missing features, or workarounds. Write "None observed" if applicable.
       placeholder: Include reproduction steps and whether the issue is repeatable.
     validations:
-      required: false
+      required: true
 
   - type: textarea
     id: evidence
     attributes:
       label: Evidence and additional information
-      description: Attach screenshots, videos, logs, or diagnostic output. You can also add relevant links.
+      description: Attach screenshots, videos, logs, or diagnostic output. You can also add relevant links. If you have no additional evidence, write "None".
       placeholder: Drag and drop attachments here, or paste links.
     validations:
-      required: false
+      required: true
