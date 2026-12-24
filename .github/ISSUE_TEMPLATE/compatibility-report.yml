@@ -56,16 +56,33 @@ body:
     validations:
       required: true
 
+  - type: dropdown
+    id: host-os
+    attributes:
+      label: Host OS
+      options:
+        - Windows
+        - Linux
+    validations:
+      required: true
+
+  - type: dropdown
+    id: guest-os
+    attributes:
+      label: Guest OS
+      description: Windows Vista is not available as a selectable guest OS yet.
+      options:
+        - Windows XP
+    validations:
+      required: true
+
   - type: textarea
     id: environment
     attributes:
       label: Test environment
-      description: Include the host OS, execution backend, guest OS, resolution, and relevant settings where known. Virtual hardware details are not needed.
+      description: Include the display resolution, refresh rate, and relevant graphics settings. Virtual hardware details are not needed.
       placeholder: |
-        Host OS:
-        Execution backend (TCG or KVM):
-        Guest OS:
-        Resolution:
+        Resolution and refresh rate:
         Graphics/settings:
     validations:
       required: true
