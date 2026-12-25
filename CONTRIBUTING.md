@@ -56,7 +56,7 @@ Both labels apply when a known VMware problem also remains unresolved in Y2KBox.
 Choose one status based on the behavior you actually tested, judged against expectations for the software's original era:
 
 - **Working:** Functions as expected out of the box, with performance and behavior in line with its era.
-- **Good enough:** Usable, but may need workarounds and has minor glitches, performance or other issues.
+- **Good enough:** Usable, but may need workarounds or have minor glitches, performance or other issues.
 - **Unacceptable:** Severe glitches, **single digit** FPS, or missing functionality makes the experience impractical.
 - **Broken:** Fails to launch, crashes, hangs, or otherwise cannot reach a usable state.
 
