@@ -17,6 +17,20 @@ Ratings describe the tested software version and configuration, not every releas
 
 There is no **Untested** status. Software without a submitted, verified report simply has no compatibility report yet.
 
+## Live compatibility statistics
+
+These figures are updated automatically from **open issues** carrying each compatibility status label.
+
+<!-- compatibility-stats:start -->
+| Compatibility status | Open reports |
+| --- | ---: |
+| [Working](https://github.com/AhayriSG/Y2KBox-Compatibility/issues?q=is%3Aissue%20is%3Aopen%20label%3AWorking) | 19 |
+| [Good enough](https://github.com/AhayriSG/Y2KBox-Compatibility/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22Good%20enough%22) | 11 |
+| [Unacceptable](https://github.com/AhayriSG/Y2KBox-Compatibility/issues?q=is%3Aissue%20is%3Aopen%20label%3AUnacceptable) | 2 |
+| [Broken](https://github.com/AhayriSG/Y2KBox-Compatibility/issues?q=is%3Aissue%20is%3Aopen%20label%3ABroken) | 3 |
+| **Playable (Working + Good enough)** | **30 / 35 (85.7%)** |
+<!-- compatibility-stats:end -->
+
 ## What does "Working" mean?
 
 Compatibility is judged against the expectations of the software's original era—not modern gaming standards.
