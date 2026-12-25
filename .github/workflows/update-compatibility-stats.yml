@@ -29,7 +29,7 @@ jobs:
         shell: bash
         run: |
           count_label() {
-            gh api search/issues \
+            gh api --method GET search/issues \
               -f q="repo:${GITHUB_REPOSITORY} is:issue is:open label:\"$1\"" \
               --jq '.total_count'
           }
@@ -47,13 +47,6 @@ jobs:
           BROKEN: ${{ steps.counts.outputs.broken }}
         shell: bash
         run: |
-          playable=$((WORKING + GOOD_ENOUGH))
-          total=$((playable + UNACCEPTABLE + BROKEN))
-          percentage="$(awk -v playable="$playable" -v total="$total" 'BEGIN {
-            if (total == 0) printf "0.0%%";
-            else printf "%.1f%%", playable * 100 / total;
-          }')"
-
           python3 - <<'PY'
           import os
           from pathlib import Path
