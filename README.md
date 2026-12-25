@@ -5,7 +5,7 @@ A community-maintained compatibility database for **games and applications runni
 Use this repository to share what works, what does not, and what limitations you encounter when running Windows XP-era software in Y2KBox. Reports are submitted through [GitHub Issues](https://github.com/AhayriSG/Y2KBox-Compatibility/issues).
 
 
-## Live compatibility statistics
+## Compatibility statistics and ratings
 
 These figures are updated automatically from **open issues** carrying each compatibility status label.
 
@@ -19,7 +19,7 @@ These figures are updated automatically from **open issues** carrying each compa
 | **Playable (Working + Good enough)** | **30 / 35 (85.7%)** |
 <!-- compatibility-stats:end -->
 
-## Compatibility ratings
+### Rating definitions
 
 Ratings describe the tested software version and configuration, not every release of that software. Choose one status based on the experience you actually tested.
 
