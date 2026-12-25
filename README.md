@@ -5,33 +5,6 @@ A community-maintained compatibility database for **games and applications runni
 Use this repository to share what works, what does not, and what limitations you encounter when running Windows XP-era software in Y2KBox. Reports are submitted through [GitHub Issues](https://github.com/AhayriSG/Y2KBox-Compatibility/issues).
 
 
-
-## Compatibility ratings
-
-Ratings describe the tested software version and configuration, not every release of that software. Choose one status based on the experience you actually tested.
-
-| Status | Meaning |
-| --- | --- |
-| [**Working**](https://github.com/AhayriSG/Y2KBox-Compatibility/issues?q=state%3Aopen%20label%3AWorking) | Functions as expected out of the box, with performance and behavior in line with its era. |
-| [**Good enough**](https://github.com/AhayriSG/Y2KBox-Compatibility/issues?q=state%3Aopen%20label%3A%22Good%20enough%22) | Usable, but may need workarounds or have minor glitches, performance or other issues. |
-| [**Unacceptable**](https://github.com/AhayriSG/Y2KBox-Compatibility/issues?q=state%3Aopen%20label%3AUnacceptable) | Severe glitches, **single digit** FPS, or missing functionality make the experience impractical. |
-| [**Broken**](https://github.com/AhayriSG/Y2KBox-Compatibility/issues?q=state%3Aopen%20label%3ABroken) | Fails to launch, crashes, hangs, or otherwise cannot reach a usable state. |
-
-There is no **Untested** status. Software without a submitted, verified report simply has no compatibility report yet.
-
-## Compatibility ratings
-
-Ratings describe the tested software version and configuration, not every release of that software. Choose one status based on the experience you actually tested.
-
-| Status | Meaning |
-| --- | --- |
-| [**Working**](https://github.com/AhayriSG/Y2KBox-Compatibility/issues?q=state%3Aopen%20label%3AWorking) | Functions as expected out of the box, with performance and behavior in line with its era. |
-| [**Good enough**](https://github.com/AhayriSG/Y2KBox-Compatibility/issues?q=state%3Aopen%20label%3A%22Good%20enough%22) | Usable, but may need workarounds or have minor glitches, performance or other issues. |
-| [**Unacceptable**](https://github.com/AhayriSG/Y2KBox-Compatibility/issues?q=state%3Aopen%20label%3AUnacceptable) | Severe glitches, **single digit** FPS, or missing functionality make the experience impractical. |
-| [**Broken**](https://github.com/AhayriSG/Y2KBox-Compatibility/issues?q=state%3Aopen%20label%3ABroken) | Fails to launch, crashes, hangs, or otherwise cannot reach a usable state. |
-
-There is no **Untested** status. Software without a submitted, verified report simply has no compatibility report yet.
-
 ## Live compatibility statistics
 
 These figures are updated automatically from **open issues** carrying each compatibility status label.
@@ -45,6 +18,20 @@ These figures are updated automatically from **open issues** carrying each compa
 | [Broken](https://github.com/AhayriSG/Y2KBox-Compatibility/issues?q=is%3Aissue%20is%3Aopen%20label%3ABroken) | 3 |
 | **Playable (Working + Good enough)** | **30 / 35 (85.7%)** |
 <!-- compatibility-stats:end -->
+
+## Compatibility ratings
+
+Ratings describe the tested software version and configuration, not every release of that software. Choose one status based on the experience you actually tested.
+
+| Status | Meaning |
+| --- | --- |
+| [**Working**](https://github.com/AhayriSG/Y2KBox-Compatibility/issues?q=state%3Aopen%20label%3AWorking) | Functions as expected out of the box, with performance and behavior in line with its era. |
+| [**Good enough**](https://github.com/AhayriSG/Y2KBox-Compatibility/issues?q=state%3Aopen%20label%3A%22Good%20enough%22) | Usable, but may need workarounds or have minor glitches, performance or other issues. |
+| [**Unacceptable**](https://github.com/AhayriSG/Y2KBox-Compatibility/issues?q=state%3Aopen%20label%3AUnacceptable) | Severe glitches, **single digit** FPS, or missing functionality make the experience impractical. |
+| [**Broken**](https://github.com/AhayriSG/Y2KBox-Compatibility/issues?q=state%3Aopen%20label%3ABroken) | Fails to launch, crashes, hangs, or otherwise cannot reach a usable state. |
+
+There is no **Untested** status. Software without a submitted, verified report simply has no compatibility report yet.
+
 
 ## What does "Working" mean?
 
