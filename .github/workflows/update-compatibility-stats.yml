@@ -30,7 +30,7 @@ jobs:
         run: |
           count_label() {
             gh api --method GET search/issues \
-              -f q="repo:${GITHUB_REPOSITORY} is:issue is:open label:\"$1\"" \
+              -f q="repo:${GITHUB_REPOSITORY} is:issue is:open label:\"$1\" label:\"Windows (TCG)\"" \
               --jq '.total_count'
           }
 
@@ -98,7 +98,7 @@ jobs:
                 <td align="right">{broken}</td>
               </tr>
               <tr>
-                <td colspan="2"><strong>Playable (Working + Good enough)</strong></td>
+                <td colspan="2"><strong>Working + Good enough</strong></td>
                 <td align="right"><strong>{playable} / {total} ({percentage})</strong></td>
               </tr>
             </tbody>
