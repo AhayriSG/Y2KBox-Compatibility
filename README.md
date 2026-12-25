@@ -10,13 +10,41 @@ Use this repository to share what works, what does not, and what limitations you
 These figures are updated automatically from **open issues** carrying each compatibility status label.
 
 <!-- compatibility-stats:start -->
-| Compatibility status | Meaning | Open reports |
-| --- | --- | ---: |
-| [**Working**](https://github.com/AhayriSG/Y2KBox-Compatibility/issues?q=is%3Aissue%20is%3Aopen%20label%3AWorking) | Functions as expected out of the box, with performance and behavior in line with its era. | 19 |
-| [**Good enough**](https://github.com/AhayriSG/Y2KBox-Compatibility/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22Good%20enough%22) | Usable, but may need workarounds or have minor glitches, performance or other issues. | 11 |
-| [**Unacceptable**](https://github.com/AhayriSG/Y2KBox-Compatibility/issues?q=is%3Aissue%20is%3Aopen%20label%3AUnacceptable) | Severe glitches, **single digit** FPS, or missing functionality make the experience impractical. | 2 |
-| [**Broken**](https://github.com/AhayriSG/Y2KBox-Compatibility/issues?q=is%3Aissue%20is%3Aopen%20label%3ABroken) | Fails to launch, crashes, hangs, or otherwise cannot reach a usable state. | 3 |
-<tr><td colspan="2"><strong>Playable (Working + Good enough)</strong></td><td><strong>30 / 35 (85.7%)</strong></td></tr>
+<table>
+  <thead>
+    <tr>
+      <th>Compatibility status</th>
+      <th>Meaning</th>
+      <th align="right">Open reports</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><a href="https://github.com/AhayriSG/Y2KBox-Compatibility/issues?q=is%3Aissue%20is%3Aopen%20label%3AWorking"><strong>Working</strong></a></td>
+      <td>Functions as expected out of the box, with performance and behavior in line with its era.</td>
+      <td align="right">19</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/AhayriSG/Y2KBox-Compatibility/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22Good%20enough%22"><strong>Good enough</strong></a></td>
+      <td>Usable, but may need workarounds or have minor glitches, performance or other issues.</td>
+      <td align="right">11</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/AhayriSG/Y2KBox-Compatibility/issues?q=is%3Aissue%20is%3Aopen%20label%3AUnacceptable"><strong>Unacceptable</strong></a></td>
+      <td>Severe glitches, <strong>single digit</strong> FPS, or missing functionality make the experience impractical.</td>
+      <td align="right">2</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/AhayriSG/Y2KBox-Compatibility/issues?q=is%3Aissue%20is%3Aopen%20label%3ABroken"><strong>Broken</strong></a></td>
+      <td>Fails to launch, crashes, hangs, or otherwise cannot reach a usable state.</td>
+      <td align="right">3</td>
+    </tr>
+    <tr>
+      <td colspan="2"><strong>Playable (Working + Good enough)</strong></td>
+      <td align="right"><strong>30 / 35 (85.7%)</strong></td>
+    </tr>
+  </tbody>
+</table>
 <!-- compatibility-stats:end -->
 
 Ratings describe the tested software version and configuration, not every release of that software. Choose one status based on the experience you actually tested.
