@@ -45,10 +45,10 @@ You can also include relevant information from the software's [PCGamingWiki](htt
 
 Use these labels independently; they describe different aspects of a report:
 
-- **vmware-limitation:** Apply when the report documents a compatibility problem in VMware Workstation. This includes historical or published VMware problems that Y2KBox has avoided or fixed. It does not imply that the same problem exists in Y2KBox.
-- **driver-limitation:** Apply when an unresolved graphics-driver or virtual-GPU-driver limitation currently affects the software in Y2KBox.
+- **vmware-known-issues:** Apply when the report documents a known compatibility problem in VMware Workstation. This includes historical or published VMware problems that Y2KBox has avoided or fixed. The label records VMware findings; it does not imply that the problem remains in Y2KBox.
+- **driver-limitation:** Apply when an unresolved virtual-GPU-driver compatibility issue affects the software in Y2KBox and the same issue is also present in VMware Workstation.
 
-Both labels may apply when a documented VMware problem also remains unresolved in Y2KBox. Use only **vmware-limitation** when Y2KBox handles the documented VMware problem correctly. Use only **driver-limitation** when the unresolved Y2KBox driver issue has no documented VMware counterpart.
+Both labels apply when a known VMware problem also remains unresolved in Y2KBox. Use only **vmware-known-issues** when Y2KBox handles the documented VMware problem correctly. Do not use **driver-limitation** unless the same unresolved virtual-GPU-driver issue affects both VMware Workstation and Y2KBox.
 
 
 ## Choosing a compatibility status
