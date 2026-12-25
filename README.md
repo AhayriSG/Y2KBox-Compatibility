@@ -22,12 +22,12 @@ These figures are updated automatically from **open issues** carrying each compa
     <tr>
       <td><a href="https://github.com/AhayriSG/Y2KBox-Compatibility/issues?q=is%3Aissue%20is%3Aopen%20label%3AWorking"><strong>Working</strong></a></td>
       <td>Functions as expected out of the box, with performance and behavior in line with its era.</td>
-      <td align="right">20</td>
+      <td align="right">19</td>
     </tr>
     <tr>
       <td><a href="https://github.com/AhayriSG/Y2KBox-Compatibility/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22Good%20enough%22"><strong>Good enough</strong></a></td>
       <td>Usable, but may need workarounds or have minor glitches, performance or other issues.</td>
-      <td align="right">12</td>
+      <td align="right">13</td>
     </tr>
     <tr>
       <td><a href="https://github.com/AhayriSG/Y2KBox-Compatibility/issues?q=is%3Aissue%20is%3Aopen%20label%3AUnacceptable"><strong>Unacceptable</strong></a></td>
