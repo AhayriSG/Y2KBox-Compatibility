@@ -7,7 +7,7 @@ Use this repository to share what works, what does not, and what limitations you
 
 ## Compatibility statistics and ratings
 
-These figures include only **Windows (TCG)** reports, so each game or application is counted once. Windows (TCG) is currently the most extensively tested environment.
+These figures include only **Windows (TCG)** reports so that each game or application is counted once, rather than counting separate reports for different host environments. Windows (TCG) is currently the most extensively tested environment. **Linux (KVM) reports are still available** [in the issue tracker](https://github.com/AhayriSG/Y2KBox-Compatibility/issues?q=is%3Aissue+state%3Aopen+label%3A%22Linux+%28KVM%29%22).
 
 The figures are updated automatically from **open issues** carrying each compatibility status label.
 
