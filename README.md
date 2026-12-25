@@ -7,7 +7,9 @@ Use this repository to share what works, what does not, and what limitations you
 
 ## Compatibility statistics and ratings
 
-These figures are updated automatically from **open issues** carrying each compatibility status label.
+These figures include only **Windows (TCG)** reports, so each game or application is counted once. Windows (TCG) is currently the most extensively tested environment.
+
+The figures are updated automatically from **open issues** carrying each compatibility status label.
 
 <!-- compatibility-stats:start -->
 <table>
@@ -40,7 +42,7 @@ These figures are updated automatically from **open issues** carrying each compa
       <td align="right">3</td>
     </tr>
     <tr>
-      <td colspan="2"><strong>Playable (Working + Good enough)</strong></td>
+      <td colspan="2"><strong>Working + Good enough</strong></td>
       <td align="right"><strong>34 / 39 (87.2%)</strong></td>
     </tr>
   </tbody>
