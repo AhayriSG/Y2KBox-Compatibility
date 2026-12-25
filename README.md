@@ -16,7 +16,7 @@ These figures are updated automatically from **open issues** carrying each compa
 | [**Good enough**](https://github.com/AhayriSG/Y2KBox-Compatibility/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22Good%20enough%22) | Usable, but may need workarounds or have minor glitches, performance or other issues. | 11 |
 | [**Unacceptable**](https://github.com/AhayriSG/Y2KBox-Compatibility/issues?q=is%3Aissue%20is%3Aopen%20label%3AUnacceptable) | Severe glitches, **single digit** FPS, or missing functionality make the experience impractical. | 2 |
 | [**Broken**](https://github.com/AhayriSG/Y2KBox-Compatibility/issues?q=is%3Aissue%20is%3Aopen%20label%3ABroken) | Fails to launch, crashes, hangs, or otherwise cannot reach a usable state. | 3 |
-| **Playable (Working + Good enough)** | | **30 / 35 (85.7%)** |
+<tr><td colspan="2"><strong>Playable (Working + Good enough)</strong></td><td><strong>30 / 35 (85.7%)</strong></td></tr>
 <!-- compatibility-stats:end -->
 
 Ratings describe the tested software version and configuration, not every release of that software. Choose one status based on the experience you actually tested.
