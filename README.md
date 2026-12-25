@@ -34,7 +34,7 @@ The figures are updated automatically from **open issues** carrying each compati
     <tr>
       <td><a href="https://github.com/AhayriSG/Y2KBox-Compatibility/issues?q=is%3Aissue%20is%3Aopen%20label%3AUnacceptable"><strong>Unacceptable</strong></a></td>
       <td>Severe glitches, <strong>single digit</strong> FPS, or missing functionality make the experience impractical.</td>
-      <td align="right">2</td>
+      <td align="right">3</td>
     </tr>
     <tr>
       <td><a href="https://github.com/AhayriSG/Y2KBox-Compatibility/issues?q=is%3Aissue%20is%3Aopen%20label%3ABroken"><strong>Broken</strong></a></td>
@@ -43,7 +43,7 @@ The figures are updated automatically from **open issues** carrying each compati
     </tr>
     <tr>
       <td colspan="2"><strong>Working + Good enough</strong></td>
-      <td align="right"><strong>33 / 39 (84.6%)</strong></td>
+      <td align="right"><strong>33 / 40 (82.5%)</strong></td>
     </tr>
   </tbody>
 </table>
