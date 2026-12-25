@@ -22,7 +22,7 @@ These figures are updated automatically from **open issues** carrying each compa
     <tr>
       <td><a href="https://github.com/AhayriSG/Y2KBox-Compatibility/issues?q=is%3Aissue%20is%3Aopen%20label%3AWorking"><strong>Working</strong></a></td>
       <td>Functions as expected out of the box, with performance and behavior in line with its era.</td>
-      <td align="right">19</td>
+      <td align="right">20</td>
     </tr>
     <tr>
       <td><a href="https://github.com/AhayriSG/Y2KBox-Compatibility/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22Good%20enough%22"><strong>Good enough</strong></a></td>
@@ -41,7 +41,7 @@ These figures are updated automatically from **open issues** carrying each compa
     </tr>
     <tr>
       <td colspan="2"><strong>Playable (Working + Good enough)</strong></td>
-      <td align="right"><strong>30 / 35 (85.7%)</strong></td>
+      <td align="right"><strong>31 / 36 (86.1%)</strong></td>
     </tr>
   </tbody>
 </table>
