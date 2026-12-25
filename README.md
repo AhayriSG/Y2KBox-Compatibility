@@ -52,7 +52,7 @@ In addition to a compatibility status, reports can use labels to identify their 
 - [**d3d8**](https://github.com/AhayriSG/Y2KBox-Compatibility/issues?q=state%3Aopen%20label%3Ad3d8) — the game uses Direct3D 8.
 - [**d3d9**](https://github.com/AhayriSG/Y2KBox-Compatibility/issues?q=state%3Aopen%20label%3Ad3d9) — the game uses Direct3D 9.
 - [**openGL**](https://github.com/AhayriSG/Y2KBox-Compatibility/issues?q=state%3Aopen%20label%3AopenGL) — the game uses OpenGL for rendering.
-- [**vmware-limitation**](https://github.com/AhayriSG/Y2KBox-Compatibility/issues?q=state%3Aopen%20label%3Avmware-limitation) — documented VMware Workstation compatibility issues, including those Y2KBox avoids or fixes.
+- [**vmware-known-issues**](https://github.com/AhayriSG/Y2KBox-Compatibility/issues?q=state%3Aopen%20label%3Avmware-known-issues) — known VMware Workstation compatibility issues, including those Y2KBox avoids or fixes.
 - [**driver-limitation**](https://github.com/AhayriSG/Y2KBox-Compatibility/issues?q=state%3Aopen%20label%3Adriver-limitation) — unresolved virtual-GPU-driver issues also present in VMware Workstation.
 - **invalid** — the report does not appear to be valid.
 
