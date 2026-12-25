@@ -68,13 +68,13 @@ jobs:
           percentage = f"{(playable / total * 100) if total else 0:.1f}%"
 
           block = f"""<!-- compatibility-stats:start -->
-          | Compatibility status | Open reports |
-          | --- | ---: |
-          | [Working](https://github.com/AhayriSG/Y2KBox-Compatibility/issues?q=is%3Aissue%20is%3Aopen%20label%3AWorking) | {working} |
-          | [Good enough](https://github.com/AhayriSG/Y2KBox-Compatibility/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22Good%20enough%22) | {good_enough} |
-          | [Unacceptable](https://github.com/AhayriSG/Y2KBox-Compatibility/issues?q=is%3Aissue%20is%3Aopen%20label%3AUnacceptable) | {unacceptable} |
-          | [Broken](https://github.com/AhayriSG/Y2KBox-Compatibility/issues?q=is%3Aissue%20is%3Aopen%20label%3ABroken) | {broken} |
-          | **Playable (Working + Good enough)** | **{playable} / {total} ({percentage})** |
+          | Compatibility status | Meaning | Open reports |
+          | --- | --- | ---: |
+          | [**Working**](https://github.com/AhayriSG/Y2KBox-Compatibility/issues?q=is%3Aissue%20is%3Aopen%20label%3AWorking) | Functions as expected out of the box, with performance and behavior in line with its era. | {working} |
+          | [**Good enough**](https://github.com/AhayriSG/Y2KBox-Compatibility/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22Good%20enough%22) | Usable, but may need workarounds or have minor glitches, performance or other issues. | {good_enough} |
+          | [**Unacceptable**](https://github.com/AhayriSG/Y2KBox-Compatibility/issues?q=is%3Aissue%20is%3Aopen%20label%3AUnacceptable) | Severe glitches, **single digit** FPS, or missing functionality make the experience impractical. | {unacceptable} |
+          | [**Broken**](https://github.com/AhayriSG/Y2KBox-Compatibility/issues?q=is%3Aissue%20is%3Aopen%20label%3ABroken) | Fails to launch, crashes, hangs, or otherwise cannot reach a usable state. | {broken} |
+          | **Playable (Working + Good enough)** | | **{playable} / {total} ({percentage})** |
           <!-- compatibility-stats:end -->"""
           before, rest = readme.split(start, 1)
           _, after = rest.split(end, 1)
