@@ -1,0 +1,102 @@
+name: Update compatibility statistics
+
+on:
+  issues:
+    types: [opened, edited, closed, reopened, labeled, unlabeled]
+  schedule:
+    - cron: "17 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: read
+
+concurrency:
+  group: compatibility-statistics
+  cancel-in-progress: false
+
+jobs:
+  update-readme:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Count open reports by compatibility status
+        id: counts
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          count_label() {
+            gh api search/issues \
+              -f q="repo:${GITHUB_REPOSITORY} is:issue is:open label:\"$1\"" \
+              --jq '.total_count'
+          }
+
+          echo "working=$(count_label 'Working')" >> "$GITHUB_OUTPUT"
+          echo "good_enough=$(count_label 'Good enough')" >> "$GITHUB_OUTPUT"
+          echo "unacceptable=$(count_label 'Unacceptable')" >> "$GITHUB_OUTPUT"
+          echo "broken=$(count_label 'Broken')" >> "$GITHUB_OUTPUT"
+
+      - name: Update README statistics
+        env:
+          WORKING: ${{ steps.counts.outputs.working }}
+          GOOD_ENOUGH: ${{ steps.counts.outputs.good_enough }}
+          UNACCEPTABLE: ${{ steps.counts.outputs.unacceptable }}
+          BROKEN: ${{ steps.counts.outputs.broken }}
+        shell: bash
+        run: |
+          playable=$((WORKING + GOOD_ENOUGH))
+          total=$((playable + UNACCEPTABLE + BROKEN))
+          percentage="$(awk -v playable="$playable" -v total="$total" 'BEGIN {
+            if (total == 0) printf "0.0%%";
+            else printf "%.1f%%", playable * 100 / total;
+          }')"
+
+          python3 - <<'PY'
+          import os
+          from pathlib import Path
+
+          path = Path("README.md")
+          readme = path.read_text(encoding="utf-8")
+          start = "<!-- compatibility-stats:start -->"
+          end = "<!-- compatibility-stats:end -->"
+
+          if readme.count(start) != 1 or readme.count(end) != 1:
+              raise SystemExit("Expected exactly one compatibility statistics marker pair.")
+
+          working = int(os.environ["WORKING"])
+          good_enough = int(os.environ["GOOD_ENOUGH"])
+          unacceptable = int(os.environ["UNACCEPTABLE"])
+          broken = int(os.environ["BROKEN"])
+          playable = working + good_enough
+          total = playable + unacceptable + broken
+          percentage = f"{(playable / total * 100) if total else 0:.1f}%"
+
+          block = f"""<!-- compatibility-stats:start -->
+          | Compatibility status | Open reports |
+          | --- | ---: |
+          | [Working](https://github.com/AhayriSG/Y2KBox-Compatibility/issues?q=is%3Aissue%20is%3Aopen%20label%3AWorking) | {working} |
+          | [Good enough](https://github.com/AhayriSG/Y2KBox-Compatibility/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22Good%20enough%22) | {good_enough} |
+          | [Unacceptable](https://github.com/AhayriSG/Y2KBox-Compatibility/issues?q=is%3Aissue%20is%3Aopen%20label%3AUnacceptable) | {unacceptable} |
+          | [Broken](https://github.com/AhayriSG/Y2KBox-Compatibility/issues?q=is%3Aissue%20is%3Aopen%20label%3ABroken) | {broken} |
+          | **Playable (Working + Good enough)** | **{playable} / {total} ({percentage})** |
+          <!-- compatibility-stats:end -->"""
+          before, rest = readme.split(start, 1)
+          _, after = rest.split(end, 1)
+          path.write_text(before + block + after, encoding="utf-8")
+          PY
+
+      - name: Commit updated statistics
+        run: |
+          if git diff --quiet -- README.md; then
+            echo "Compatibility statistics are already up to date."
+            exit 0
+          fi
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "docs: update compatibility statistics"
+          git push
