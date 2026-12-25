@@ -49,6 +49,8 @@ These figures are updated automatically from **open issues** carrying each compa
 
 Ratings describe the tested software version and configuration, not every release of that software. Choose one status based on the experience you actually tested.
 
+Copy-protection behavior is not, by itself, a Y2KBox compatibility issue. If a game shows an error or unusual behavior because of its own copy-protection system, document it as an external caveat and do not treat it as a Y2KBox defect or lower the compatibility rating for that reason. If there is evidence that Y2KBox causes or contributes to the problem, report that as a compatibility issue and investigate it separately.
+
 There is no **Untested** status. Software without a submitted, verified report simply has no compatibility report yet.
 
 
