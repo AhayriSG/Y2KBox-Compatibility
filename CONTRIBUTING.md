@@ -41,6 +41,16 @@ The report form includes separate fields for **VMware Workstation compatibility*
 
 You can also include relevant information from the software's [PCGamingWiki](https://www.pcgamingwiki.com/wiki/Home) page, such as graphics APIs, known issues, patches, or compatibility notes. Clearly distinguish published information from your own test results.
 
+## Limitation labels
+
+Use these labels independently; they describe different aspects of a report:
+
+- **vmware-limitation:** Apply when the report documents a compatibility problem in VMware Workstation. This includes historical or published VMware problems that Y2KBox has avoided or fixed. It does not imply that the same problem exists in Y2KBox.
+- **driver-limitation:** Apply when an unresolved graphics-driver or virtual-GPU-driver limitation currently affects the software in Y2KBox.
+
+Both labels may apply when a documented VMware problem also remains unresolved in Y2KBox. Use only **vmware-limitation** when Y2KBox handles the documented VMware problem correctly. Use only **driver-limitation** when the unresolved Y2KBox driver issue has no documented VMware counterpart.
+
+
 ## Choosing a compatibility status
 
 Choose one status based on the behavior you actually tested, judged against expectations for the software's original era:
