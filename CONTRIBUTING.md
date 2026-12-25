@@ -51,6 +51,10 @@ Use these labels independently; they describe different aspects of a report:
 Both labels apply when a known VMware problem also remains unresolved in Y2KBox. Use only **vmware-known-issues** when Y2KBox handles the documented VMware problem correctly. Do not use **driver-limitation** unless the same unresolved virtual-GPU-driver issue affects both VMware Workstation and Y2KBox.
 
 
+## Copy protection and external issues
+
+Copy-protection behavior is not, by itself, a Y2KBox compatibility issue. Errors or unusual behavior caused by a game's own copy-protection system should be documented as an external caveat, not treated as a Y2KBox defect. Do not lower the compatibility status solely because of confirmed external copy-protection behavior when the game otherwise functions as expected. If evidence suggests that Y2KBox causes or contributes to the problem, report the symptoms and investigate it as a potential compatibility issue rather than assuming it is external.
+
 ## Choosing a compatibility status
 
 Choose one status based on the behavior you actually tested, judged against expectations for the software's original era:
