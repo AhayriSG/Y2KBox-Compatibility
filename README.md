@@ -64,7 +64,7 @@ A report should describe the actual tested experience. Include the resolution, s
 
 ### Good enough
 
-**Good enough** typically means the software is usable, but performance is not optimal for the tested configuration. It may also involve minor glitches, other issues, or workarounds, but those are not necessarily the main reason for this rating.
+**Good enough** typically means the software is usable, but performance is not optimal for the tested configuration. Minor glitches, other issues, or required workarounds may also be present. So far, our testing suggests that suboptimal performance is the most common reason for this rating.
 
 ## What can be reported?
 
