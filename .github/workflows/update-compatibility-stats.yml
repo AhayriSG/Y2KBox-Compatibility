@@ -65,9 +65,36 @@ jobs:
           broken = int(os.environ["BROKEN"])
           total = working + good_enough + unacceptable + broken
 
-          def report_count(count):
-              percentage = int(count / total * 100) if total else 0
-              return f"{count} ({percentage}%)"
+          def calculate_percentages(counts):
+              if not total:
+                  return {name: 0 for name in counts}
+
+              exact = {name: count * 100 / total for name, count in counts.items()}
+              percentages = {name: int(value) for name, value in exact.items()}
+              remaining = 100 - sum(percentages.values())
+
+              # Distribute leftover percentage points by largest fractional remainder.
+              # Dict insertion order provides a stable tie-breaker.
+              ranked = sorted(
+                  counts,
+                  key=lambda name: exact[name] - percentages[name],
+                  reverse=True,
+              )
+              for name in ranked[:remaining]:
+                  percentages[name] += 1
+
+              return percentages
+
+          counts = {
+              "working": working,
+              "good_enough": good_enough,
+              "unacceptable": unacceptable,
+              "broken": broken,
+          }
+          percentages = calculate_percentages(counts)
+
+          def report_count(name):
+              return f"{counts[name]} ({percentages[name]}%)"
 
           block = f"""<!-- compatibility-stats:start -->
           <table>
@@ -82,22 +109,22 @@ jobs:
               <tr>
                 <td><a href="https://github.com/AhayriSG/Y2KBox-Compatibility/issues?q=is%3Aissue%20is%3Aopen%20label%3AWorking"><strong>Working</strong></a></td>
                 <td>Functions as expected out of the box, with performance and behavior in line with its era.</td>
-                <td align="right">{report_count(working)}</td>
+                <td align="right">{report_count('working')}</td>
               </tr>
               <tr>
                 <td><a href="https://github.com/AhayriSG/Y2KBox-Compatibility/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22Good%20enough%22"><strong>Good enough</strong></a></td>
-                <td>Usable, but may need workarounds or have minor glitches, performance or other issues.</td>
-                <td align="right">{report_count(good_enough)}</td>
+                <td>Usable, but may need workarounds or have minor glitches, performance, or other issues.</td>
+                <td align="right">{report_count('good_enough')}</td>
               </tr>
               <tr>
                 <td><a href="https://github.com/AhayriSG/Y2KBox-Compatibility/issues?q=is%3Aissue%20is%3Aopen%20label%3AUnacceptable"><strong>Unacceptable</strong></a></td>
-                <td>Severe glitches, <strong>single digit</strong> FPS, or missing functionality make the experience impractical.</td>
-                <td align="right">{report_count(unacceptable)}</td>
+                <td>Severe glitches, <strong>single-digit</strong> FPS, or missing functionality make the experience impractical.</td>
+                <td align="right">{report_count('unacceptable')}</td>
               </tr>
               <tr>
                 <td><a href="https://github.com/AhayriSG/Y2KBox-Compatibility/issues?q=is%3Aissue%20is%3Aopen%20label%3ABroken"><strong>Broken</strong></a></td>
                 <td>Fails to launch, crashes, hangs, or otherwise cannot reach a usable state.</td>
-                <td align="right">{report_count(broken)}</td>
+                <td align="right">{report_count('broken')}</td>
               </tr>
             </tbody>
           </table>
