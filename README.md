@@ -39,7 +39,7 @@ The figures are updated automatically from **open issues** carrying each compati
     <tr>
       <td><a href="https://github.com/AhayriSG/Y2KBox-Compatibility/issues?q=is%3Aissue%20is%3Aopen%20label%3ABroken"><strong>Broken</strong></a></td>
       <td>Fails to launch, crashes, hangs, or otherwise cannot reach a usable state.</td>
-      <td align="right">2 (4%)</td>
+      <td align="right">2 (5%)</td>
     </tr>
   </tbody>
 </table>
