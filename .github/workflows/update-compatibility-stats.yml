@@ -30,7 +30,7 @@ jobs:
         run: |
           count_label() {
             gh api --method GET search/issues \
-              -f q="repo:${GITHUB_REPOSITORY} is:issue is:open label:\"$1\" label:\"Windows (TCG)\"" \
+              -f q="repo:${GITHUB_REPOSITORY} is:issue is:open label:\"$1\" label:\"Game\" label:\"Windows (TCG)\"" \
               --jq '.total_count'
           }
 
