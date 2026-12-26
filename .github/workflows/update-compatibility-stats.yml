@@ -63,9 +63,11 @@ jobs:
           good_enough = int(os.environ["GOOD_ENOUGH"])
           unacceptable = int(os.environ["UNACCEPTABLE"])
           broken = int(os.environ["BROKEN"])
-          playable = working + good_enough
-          total = playable + unacceptable + broken
-          percentage = f"{(playable / total * 100) if total else 0:.1f}%"
+          total = working + good_enough + unacceptable + broken
+
+          def report_count(count):
+              percentage = (count / total * 100) if total else 0
+              return f"{count} ({percentage:.1f}%)"
 
           block = f"""<!-- compatibility-stats:start -->
           <table>
@@ -80,26 +82,22 @@ jobs:
               <tr>
                 <td><a href="https://github.com/AhayriSG/Y2KBox-Compatibility/issues?q=is%3Aissue%20is%3Aopen%20label%3AWorking"><strong>Working</strong></a></td>
                 <td>Functions as expected out of the box, with performance and behavior in line with its era.</td>
-                <td align="right">{working}</td>
+                <td align="right">{report_count(working)}</td>
               </tr>
               <tr>
                 <td><a href="https://github.com/AhayriSG/Y2KBox-Compatibility/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22Good%20enough%22"><strong>Good enough</strong></a></td>
                 <td>Usable, but may need workarounds or have minor glitches, performance or other issues.</td>
-                <td align="right">{good_enough}</td>
+                <td align="right">{report_count(good_enough)}</td>
               </tr>
               <tr>
                 <td><a href="https://github.com/AhayriSG/Y2KBox-Compatibility/issues?q=is%3Aissue%20is%3Aopen%20label%3AUnacceptable"><strong>Unacceptable</strong></a></td>
                 <td>Severe glitches, <strong>single digit</strong> FPS, or missing functionality make the experience impractical.</td>
-                <td align="right">{unacceptable}</td>
+                <td align="right">{report_count(unacceptable)}</td>
               </tr>
               <tr>
                 <td><a href="https://github.com/AhayriSG/Y2KBox-Compatibility/issues?q=is%3Aissue%20is%3Aopen%20label%3ABroken"><strong>Broken</strong></a></td>
                 <td>Fails to launch, crashes, hangs, or otherwise cannot reach a usable state.</td>
-                <td align="right">{broken}</td>
-              </tr>
-              <tr>
-                <td colspan="2"><strong>Working + Good enough</strong></td>
-                <td align="right"><strong>{playable} / {total} ({percentage})</strong></td>
+                <td align="right">{report_count(broken)}</td>
               </tr>
             </tbody>
           </table>
