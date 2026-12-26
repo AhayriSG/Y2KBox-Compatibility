@@ -66,8 +66,8 @@ jobs:
           total = working + good_enough + unacceptable + broken
 
           def report_count(count):
-              percentage = (count / total * 100) if total else 0
-              return f"{count} ({percentage:.1f}%)"
+              percentage = int(count / total * 100) if total else 0
+              return f"{count} ({percentage}%)"
 
           block = f"""<!-- compatibility-stats:start -->
           <table>
