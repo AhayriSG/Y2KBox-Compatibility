@@ -24,7 +24,7 @@ The figures are updated automatically from **open issues** carrying each compati
     <tr>
       <td><a href="https://github.com/AhayriSG/Y2KBox-Compatibility/issues?q=is%3Aissue%20is%3Aopen%20label%3AWorking"><strong>Working</strong></a></td>
       <td>Functions as expected out of the box, with performance and behavior in line with its era.</td>
-      <td align="right">23 (57%)</td>
+      <td align="right">24 (60%)</td>
     </tr>
     <tr>
       <td><a href="https://github.com/AhayriSG/Y2KBox-Compatibility/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22Good%20enough%22"><strong>Good enough</strong></a></td>
@@ -39,7 +39,7 @@ The figures are updated automatically from **open issues** carrying each compati
     <tr>
       <td><a href="https://github.com/AhayriSG/Y2KBox-Compatibility/issues?q=is%3Aissue%20is%3Aopen%20label%3ABroken"><strong>Broken</strong></a></td>
       <td>Fails to launch, crashes, hangs, or otherwise cannot reach a usable state.</td>
-      <td align="right">4 (10%)</td>
+      <td align="right">3 (7%)</td>
     </tr>
   </tbody>
 </table>
