@@ -28,12 +28,12 @@ The figures are updated automatically from **open issues** carrying each compati
     </tr>
     <tr>
       <td><a href="https://github.com/AhayriSG/Y2KBox-Compatibility/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22Good%20enough%22"><strong>Good enough</strong></a></td>
-      <td>Usable, but may need workarounds or have minor glitches, performance or other issues.</td>
+      <td>Usable, but may need workarounds or have minor glitches, performance, or other issues.</td>
       <td align="right">10 (24%)</td>
     </tr>
     <tr>
       <td><a href="https://github.com/AhayriSG/Y2KBox-Compatibility/issues?q=is%3Aissue%20is%3Aopen%20label%3AUnacceptable"><strong>Unacceptable</strong></a></td>
-      <td>Severe glitches, <strong>single digit</strong> FPS, or missing functionality make the experience impractical.</td>
+      <td>Severe glitches, <strong>single-digit</strong> FPS, or missing functionality make the experience impractical.</td>
       <td align="right">2 (4%)</td>
     </tr>
     <tr>
