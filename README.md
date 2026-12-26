@@ -52,13 +52,19 @@ Copy-protection behavior is not, by itself, a Y2KBox compatibility issue. If a g
 There is no **Untested** status. Software without a submitted, verified report simply has no compatibility report yet.
 
 
-## What does "Working" mean?
+## What do the compatibility statuses actually mean?
+
+### Working
 
 Compatibility is judged against the expectations of the software's original era—not modern gaming standards.
 
 For example, a game that runs well at 800×600 or 1024×768 with period-appropriate performance can be **Working**. It does not need to support 1080p, 144 Hz, ultrawide displays, modern graphics features, or other enhancements that were not expected at the time.
 
 A report should describe the actual tested experience. Include the resolution, settings, host operating system, and execution backend where possible.
+
+### Good enough
+
+**Good enough** typically means the software is usable, but performance is not optimal for the tested configuration. It may also involve minor glitches, other issues, or workarounds, but those are not necessarily the main reason for this rating.
 
 ## What can be reported?
 
