@@ -7,7 +7,7 @@ Use this repository to share what works, what does not, and what limitations you
 
 ## Compatibility statistics and ratings
 
-These figures include only **Windows (TCG)** reports so that each game or application is counted once, rather than counting separate reports for different host environments. Windows (TCG) is currently the most extensively tested environment. **Linux (KVM) reports are still available** [in the issue tracker](https://github.com/AhayriSG/Y2KBox-Compatibility/issues?q=is%3Aissue+state%3Aopen+label%3A%22Linux+%28KVM%29%22).
+These figures include only open reports labelled **Game** and **Windows (TCG)**. Most emulation projects present compatibility statistics primarily around games, and users generally look to these figures to understand how well an emulator runs games. Mixing games with general-purpose applications could give a misleading impression of gaming compatibility by making it appear better or worse than it is. The issue tracker still welcomes both games and applications; applications are simply excluded from these game-focused statistics. Windows (TCG) is currently the most extensively tested environment. **Linux (KVM) reports are still available** [in the issue tracker](https://github.com/AhayriSG/Y2KBox-Compatibility/issues?q=is%3Aissue+state%3Aopen+label%3A%22Linux+%28KVM%29%22).
 
 The figures are updated automatically from **open issues** carrying each compatibility status label.
 
